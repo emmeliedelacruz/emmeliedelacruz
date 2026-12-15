@@ -1,0 +1,18 @@
+html,body{margin:0}
+body{-webkit-font-smoothing:antialiased}
+.site-hdr{position:sticky;top:0;z-index:50}
+.hdr-m{display:none!important}
+@media(max-width:767px){.hdr-d{display:none!important}.hdr-m{display:flex!important}}
+a.bubble-element{text-decoration:none;color:inherit;cursor:pointer}
+a.bubble-element.Text{display:flex}
+h2.bubble-element,h3.bubble-element{margin:0;font-weight:inherit}
+h1.bubble-element{margin:0}
+.faq-a{margin:8px 0 0;font:400 16px/1.5 "DM Sans",sans-serif;opacity:.85;max-width:60ch}
+.bubble-element{box-sizing:border-box}
+img.bubble-image,.bubble-element.Image img{max-width:100%}
+[hidden]{display:none!important}
+.v-t,.v-m{display:none}
+@media(max-width:991px){.v-d{display:none}.v-t{display:inline}}
+@media(max-width:599px){.v-t{display:none}.v-m{display:inline}}
+
+.hs-img{display:block;width:100%!important;height:auto!important;aspect-ratio:3/4;object-fit:cover}

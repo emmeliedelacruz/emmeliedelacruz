@@ -1,0 +1,14 @@
+@media(min-width:600px) and (max-width:991px){}
+@media(max-width:599px){[data-s="0"]{padding:166px 24px 56px !important}
+[data-s="5"]{font-size:60px !important}
+[data-s="7"]{font-size:32px !important}
+[data-s="9"]{font-size:20px !important}
+[data-s="17"]{padding:56px 24px !important}
+[data-s="19"]{font-size:32px !important}
+[data-s="45"]{padding:56px 24px !important}
+[data-s="47"]{font-size:32px !important}
+[data-s="86"]{padding:56px 24px !important}
+[data-s="87"]{padding:24px !important}
+[data-s="88"]{font-size:32px !important}
+[data-s="105"]{padding:26px 20px !important}
+[data-s="106"]{max-width:100% !important;min-width:100% !important;width:100% !important}}

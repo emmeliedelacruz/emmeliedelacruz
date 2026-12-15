@@ -1,0 +1,10 @@
+@media(min-width:600px) and (max-width:991px){[data-s="2"]{font-size:52px !important}}
+@media(max-width:599px){[data-s="0"]{padding:158px 16px 48px !important}
+[data-s="2"]{font-size:40px !important}
+[data-s="72"]{padding:44px 16px !important}
+[data-s="102"]{padding:56px 16px !important}
+[data-s="103"]{font-size:36px !important}
+[data-s="150"]{padding:60px 16px 64px !important}
+[data-s="151"]{font-size:34px !important}
+[data-s="155"]{padding:26px 20px !important}
+[data-s="156"]{max-width:100% !important;min-width:100% !important;width:100% !important}}
