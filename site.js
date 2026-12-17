@@ -18,3 +18,13 @@ document.addEventListener('click',function(e){
   document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-faq-row]')){e.preventDefault();toggle(e.target)}});
 })();
 document.addEventListener('click',function(e){var b=e.target.closest('[data-href]');if(b){var h=b.getAttribute('data-href');if(/^https?:/.test(h)&&h.indexOf(location.host)<0)window.location.href=h;else window.location.href=h}});
+
+function bitbCopy(btn){
+  var txt=btn.getAttribute('data-text')||'';
+  if(!txt){var id=btn.getAttribute('data-target'),el=id&&(document.getElementById(id)||document.querySelector('.'+id));if(el)txt=el.textContent}
+  if(!txt)return;
+  var span=btn.querySelector('span'),old=span?span.textContent:'';
+  function ok(){btn.classList.add('done');if(span)span.textContent='Copied';setTimeout(function(){btn.classList.remove('done');if(span)span.textContent=old},1500)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt.trim()).then(ok)}
+  else{var a=document.createElement('textarea');a.value=txt.trim();document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(a)}
+}
