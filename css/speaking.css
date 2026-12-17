@@ -10642,3 +10642,20 @@ body {--stylesheet-active: r77474859876fd159f39b64d9f50e082e;}
 
 body{-webkit-font-smoothing:antialiased}h1.bubble-element,h2.bubble-element,h3.bubble-element{text-wrap:balance}.baTaJlt,.baTaJml{text-wrap:pretty}
 .bitb-copy{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;height:100%;width:100%;box-sizing:border-box;padding:0 20px;border:1px solid #1A1918;background:transparent;color:#1A1918;font:800 14px/1 'DM Sans',Arial,sans-serif;cursor:pointer;border-radius:0;white-space:nowrap}.bitb-copy svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;flex:none}.bitb-copy.red{background:#F53C28;border-color:#F53C28}.bitb-copy.red:hover{background:#1A1918;border-color:#1A1918;color:#FAF6EA}.bitb-copy.ink{background:#1A1918;color:#FAF6EA}.bitb-copy.ink:hover{background:#1D3561;border-color:#1D3561}.bitb-copy.light{color:#FAF6EA;border-color:#FAF6EA}.bitb-copy.light:hover{background:#FAF6EA;color:#1A1918}.bitb-copy.done,.bitb-copy.done:hover{background:#E5F557!important;border-color:#1A1918!important;color:#1A1918!important}.bitb-copy:focus-visible{outline:3px solid #1D3561;outline-offset:3px}
+.b-root .bio-namecard {
+  align-self: center;
+  width: 100%;
+  max-width: 1280px;
+  box-sizing: border-box;
+  padding: 96px 56px 0 56px;
+}
+.b-root .bio-namecard .bubble-element.baTaKnaJ {
+  max-width: 640px;
+}
+.b-root .bio-namecard + .bubble-element.baTaKkv {
+  padding-top: 72px;
+}
+@media (max-width: 767px) {
+  .b-root .bio-namecard { padding: 56px 20px 0 20px; }
+  .b-root .bio-namecard + .bubble-element.baTaKkv { padding-top: 48px; }
+}
