@@ -17,7 +17,7 @@ document.addEventListener('click',function(e){
   document.addEventListener('click',function(e){var r=e.target.closest('[data-faq-row]');if(r)toggle(r)});
   document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-faq-row]')){e.preventDefault();toggle(e.target)}});
 })();
-document.addEventListener('click',function(e){var b=e.target.closest('[data-href]');if(b){var h=b.getAttribute('data-href');if(/^https?:/.test(h)&&h.indexOf(location.host)<0)window.location.href=h;else window.location.href=h}});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-href]');if(b){var h=b.getAttribute('data-href');if(b.hasAttribute('data-newtab')){window.open(h,'_blank','noopener');return}if(/^https?:/.test(h)&&h.indexOf(location.host)<0)window.location.href=h;else window.location.href=h}});
 
 function bitbCopy(btn){
   var txt=btn.getAttribute('data-text')||'';
